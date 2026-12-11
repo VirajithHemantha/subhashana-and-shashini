@@ -46,7 +46,7 @@ export const WEDDING = {
   // First screen image (shown before the video plays). Tip: use the video's first frame.
   introImage: '/intro-poster.jpg',
   introVideo: '/Couple_walking_along_wooden_pathway_547230dd.mp4',
-  music: '/a-thousand-years.mp3',
+  music: '/Christina Perri - A Thousand Years [Official Music Video] - Christina Perri.mp3',
 
   // Google Apps Script web app URL that saves RSVPs and wishes
   // (deploy google-apps-script/code.gs and paste the /exec URL here)
